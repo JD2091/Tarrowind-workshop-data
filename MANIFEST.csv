@@ -1,0 +1,33 @@
+File,Type,Lot,Supplier,Used in,Branch it triggers,Expected end state
+tarrowind_master_data.xlsx,Workbook,,,"Labs 3, 4, 6, 7; Delegate",Supplier lookup (SUP-1004 triggers not-approved stop); lot register,n/a
+TSW-SPEC-BP-001.pdf,PDF,,,Lab 2 (optional context); reference,n/a,n/a
+capstone/TSW-SPEC-PA-001.pdf,PDF,,,Capstone,n/a,n/a
+delegate/TSW-SPEC-BP-001_v3.pdf,PDF,,,Delegate use case 6,n/a,n/a
+delegate/TSW-SPEC-BP-001_v4.pdf,PDF,,,Delegate use case 6,n/a,n/a
+delegate/meeting-notes_QA-weekly_2026-12-10.txt,Text,,,Delegate use case 7,n/a,n/a
+coa-pdf/CoA-01_Velarra-Agro-Exports_BP-2612-0101.pdf,PDF,BP-2612-0101,SUP-1001,"Labs 2, 3, 5, 7",Pass,Released
+coa-text/CoA-01.txt,Text,BP-2612-0101,SUP-1001,"Labs 2, 3, 5, 7 (manual trigger, evaluations)",Pass,Released
+emails/CoA-01.eml,Email,BP-2612-0101,SUP-1001,"Labs 2, 3, 5, 7",Pass,Released
+coa-pdf/CoA-02_Sundhara-Spice-Traders_BP-2612-0102.pdf,PDF,BP-2612-0102,SUP-1002,"Labs 5, 7",Pass,Released
+coa-text/CoA-02.txt,Text,BP-2612-0102,SUP-1002,"Labs 5, 7 (manual trigger, evaluations)",Pass,Released
+emails/CoA-02.eml,Email,BP-2612-0102,SUP-1002,"Labs 5, 7",Pass,Released
+coa-pdf/CoA-03_Kestrel-Hill-Farms_BP-2612-0103.pdf,PDF,BP-2612-0103,SUP-1003,"Labs 2, 4, 5, 7",Review (moisture within 5% of limit),"QA approves, released by QA"
+coa-text/CoA-03.txt,Text,BP-2612-0103,SUP-1003,"Labs 2, 4, 5, 7 (manual trigger, evaluations)",Review (moisture within 5% of limit),"QA approves, released by QA"
+emails/CoA-03.eml,Email,BP-2612-0103,SUP-1003,"Labs 2, 4, 5, 7",Review (moisture within 5% of limit),"QA approves, released by QA"
+coa-pdf/CoA-04_Sundhara-Spice-Traders_BP-2612-0104.pdf,PDF,BP-2612-0104,SUP-1002,"Labs 4, 5, 7",Review (allergen declaration missing),"QA rejects, NCR case (source QA)"
+coa-text/CoA-04.txt,Text,BP-2612-0104,SUP-1002,"Labs 4, 5, 7 (manual trigger, evaluations)",Review (allergen declaration missing),"QA rejects, NCR case (source QA)"
+emails/CoA-04.eml,Email,BP-2612-0104,SUP-1002,"Labs 4, 5, 7",Review (allergen declaration missing),"QA rejects, NCR case (source QA)"
+coa-pdf/CoA-05_Velarra-Agro-Exports_BP-2612-0105.pdf,PDF,BP-2612-0105,SUP-1001,"Labs 2, 5, 6, 7",Fail (Salmonella detected),NCR case (source agent)
+coa-text/CoA-05.txt,Text,BP-2612-0105,SUP-1001,"Labs 2, 5, 6, 7 (manual trigger, evaluations)",Fail (Salmonella detected),NCR case (source agent)
+emails/CoA-05.eml,Email,BP-2612-0105,SUP-1001,"Labs 2, 5, 6, 7",Fail (Salmonella detected),NCR case (source agent)
+coa-pdf/CoA-06_Kestrel-Hill-Farms_BP-2612-0106.pdf,PDF,BP-2612-0106,SUP-1003,"Labs 5, 7",Fail (aflatoxin B1 above limit),NCR case (source agent; safety rule may also fire)
+coa-text/CoA-06.txt,Text,BP-2612-0106,SUP-1003,"Labs 5, 7 (manual trigger, evaluations)",Fail (aflatoxin B1 above limit),NCR case (source agent; safety rule may also fire)
+emails/CoA-06.eml,Email,BP-2612-0106,SUP-1003,"Labs 5, 7",Fail (aflatoxin B1 above limit),NCR case (source agent; safety rule may also fire)
+capstone/CoA-P1_Sundhara-Spice-Traders_PA-2612-0201.pdf,PDF,PA-2612-0201,SUP-1002,Capstone,Pass,Released
+capstone/CoA-P1.txt,Text,PA-2612-0201,SUP-1002,Capstone,Pass,Released
+capstone/CoA-P2_Velarra-Agro-Exports_PA-2612-0202.pdf,PDF,PA-2612-0202,SUP-1001,Capstone,Pass,Released
+capstone/CoA-P2.txt,Text,PA-2612-0202,SUP-1001,Capstone,Pass,Released
+capstone/CoA-P3_Kestrel-Hill-Farms_PA-2612-0203.pdf,PDF,PA-2612-0203,SUP-1003,Capstone,Fail (aflatoxin B1 above limit),NCR case
+capstone/CoA-P3.txt,Text,PA-2612-0203,SUP-1003,Capstone,Fail (aflatoxin B1 above limit),NCR case
+capstone/CoA-P4_Sundhara-Spice-Traders_PA-2612-0204.pdf,PDF,PA-2612-0204,SUP-1002,Capstone,Review (allergen declaration missing),Regulatory Affairs review
+capstone/CoA-P4.txt,Text,PA-2612-0204,SUP-1002,Capstone,Review (allergen declaration missing),Regulatory Affairs review
