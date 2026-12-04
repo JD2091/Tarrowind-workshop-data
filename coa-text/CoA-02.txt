@@ -1,0 +1,30 @@
+CERTIFICATE OF ANALYSIS
+Supplier: Sundhara Spice Traders (SUP-1002)
+Address: 22 Mill Lane, Kumily 685509, Kerala, India
+CoA reference: SST-CoA-26-1182
+Date of issue: 03 Dec 2026
+Customer: Tarrowind Spice Works
+Product: Black pepper, whole (Piper nigrum L.)
+Customer lot number: BP-2612-0102
+Customer specification: TSW-SPEC-BP-001
+Quantity: 8,000 kg (320 x 25 kg jute bags)
+Origin: Idukki, Kerala, India
+Date of processing: 20 Nov 2026
+
+Results:
+- Moisture: 10.9 % w/w
+- Volatile oil: 2.4 mL/100 g
+- Extraneous matter: 0.6 % w/w
+- Total plate count: 4.8 x 10^5 cfu/g
+- E. coli: <3 cfu/g
+- Salmonella: Not detected in 25 g
+- Aflatoxin B1: 0.8 µg/kg
+- Total aflatoxins (B1+B2+G1+G2): 1.5 µg/kg
+
+Allergen cross-contact declaration:
+We declare that this lot was cleaned, graded and packed on dedicated spice lines. No ingredients containing the major food allergens (cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin, molluscs) are handled at this site, and there is no risk of allergen cross-contact.
+Signed: Arun Pillai, Laboratory In-charge, 03 Dec 2026
+
+Approved for release by Arun Pillai, Laboratory In-charge.
+
+SYNTHETIC DATA FOR TRAINING ONLY. Fictional company, supplier and values.

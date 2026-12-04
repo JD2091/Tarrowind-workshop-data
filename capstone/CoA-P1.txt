@@ -1,0 +1,30 @@
+CERTIFICATE OF ANALYSIS
+Supplier: Sundhara Spice Traders (SUP-1002)
+Address: 22 Mill Lane, Kumily 685509, Kerala, India
+CoA reference: SST-CoA-26-1204
+Date of issue: 08 Dec 2026
+Customer: Tarrowind Spice Works
+Product: Paprika, ground (Capsicum annuum L.)
+Customer lot number: PA-2612-0201
+Customer specification: TSW-SPEC-PA-001
+Quantity: 4,000 kg (160 x 25 kg paper bags)
+Origin: Guntur, Andhra Pradesh, India
+Date of processing: 28 Nov 2026
+
+Results:
+- Moisture: 8.9 % w/w
+- ASTA colour value: 152 ASTA units
+- Extraneous matter: 0.2 % w/w
+- Total plate count: 2.4 x 10^5 cfu/g
+- E. coli: <3 cfu/g
+- Salmonella: Not detected in 25 g
+- Aflatoxin B1: 1.1 µg/kg
+- Total aflatoxins (B1+B2+G1+G2): 1.9 µg/kg
+
+Allergen cross-contact declaration:
+We declare that this lot was cleaned, graded and packed on dedicated spice lines. No ingredients containing the major food allergens (cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin, molluscs) are handled at this site, and there is no risk of allergen cross-contact.
+Signed: Arun Pillai, Laboratory In-charge, 08 Dec 2026
+
+Approved for release by Arun Pillai, Laboratory In-charge.
+
+SYNTHETIC DATA FOR TRAINING ONLY. Fictional company, supplier and values.

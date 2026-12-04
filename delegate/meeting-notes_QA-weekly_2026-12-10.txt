@@ -1,0 +1,10 @@
+Tarrowind Spice Works - QA weekly sync (synthetic sample)
+Date: 10 Dec 2026, 11:00-11:45
+Attendees: Meera Kulkarni (QA Manager), Dev Sharma (Goods Inward), Priya Nair (Regulatory Affairs), Sameer Joshi (Procurement)
+
+- BP-2612-0105 (Velarra) is on hold after a Salmonella positive. Meera to confirm the destruction or return decision with Procurement by Friday.
+- Kestrel Hill Farms has had two aflatoxin failures this quarter. Sameer to ask them for their drying and storage records before next week's sync.
+- Priya says the paprika spec TSW-SPEC-PA-001 is approved; she'll circulate it to suppliers by 15 Dec.
+- Dev reports three lots still waiting for a CoA (BP-2612-0107, 0108, 0109). Dev to chase the suppliers today.
+- Agreed to trial the automated CoA check on all black pepper lots from January. Meera owns the go-live checklist; due 20 Dec.
+- Next sync: 17 Dec, same time.

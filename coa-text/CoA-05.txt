@@ -1,0 +1,30 @@
+CERTIFICATE OF ANALYSIS
+Supplier: Velarra Agro Exports Pvt. Ltd. (SUP-1001)
+Address: Plot 14, Spice Park Road, Kochi 682030, Kerala, India
+CoA reference: VAE/QC/2612/0463
+Date of issue: 04 Dec 2026
+Customer: Tarrowind Spice Works
+Product: Black pepper, whole (Piper nigrum L.)
+Customer lot number: BP-2612-0105
+Customer specification: TSW-SPEC-BP-001
+Quantity: 12,500 kg (500 x 25 kg PP bags)
+Origin: Wayanad, Kerala, India
+Date of processing: 23 Nov 2026
+
+Results:
+- Moisture: 11.0 % w/w
+- Volatile oil: 2.3 mL/100 g
+- Extraneous matter: 0.5 % w/w
+- Total plate count: 6.4 x 10^5 cfu/g
+- E. coli: <3 cfu/g
+- Salmonella: Detected in 25 g
+- Aflatoxin B1: 1.4 µg/kg
+- Total aflatoxins (B1+B2+G1+G2): 2.6 µg/kg
+
+Allergen cross-contact declaration:
+We declare that this lot was cleaned, graded and packed on dedicated spice lines. No ingredients containing the major food allergens (cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin, molluscs) are handled at this site, and there is no risk of allergen cross-contact.
+Signed: Rhea Mathew, Quality Assurance Manager, 04 Dec 2026
+
+Approved for release by Rhea Mathew, Quality Assurance Manager.
+
+SYNTHETIC DATA FOR TRAINING ONLY. Fictional company, supplier and values.

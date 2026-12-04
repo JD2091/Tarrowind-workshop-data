@@ -1,0 +1,30 @@
+CERTIFICATE OF ANALYSIS
+Supplier: Kestrel Hill Farms (Pvt) Ltd (SUP-1003)
+Address: No. 7, Estate Road, Matale 21000, Sri Lanka
+CoA reference: KHF/CA/26/0417
+Date of issue: 09 Dec 2026
+Customer: Tarrowind Spice Works
+Product: Paprika, ground (Capsicum annuum L.)
+Customer lot number: PA-2612-0203
+Customer specification: TSW-SPEC-PA-001
+Quantity: 3,000 kg (120 x 25 kg paper bags)
+Origin: Matale, Sri Lanka
+Date of processing: 30 Nov 2026
+
+Results:
+- Moisture: 9.1 % w/w
+- ASTA colour value: 128 ASTA units
+- Extraneous matter: 0.5 % w/w
+- Total plate count: 4.1 x 10^5 cfu/g
+- E. coli: <3 cfu/g
+- Salmonella: Not detected in 25 g
+- Aflatoxin B1: 6.3 µg/kg
+- Total aflatoxins (B1+B2+G1+G2): 8.0 µg/kg
+
+Allergen cross-contact declaration:
+We declare that this lot was cleaned, graded and packed on dedicated spice lines. No ingredients containing the major food allergens (cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin, molluscs) are handled at this site, and there is no risk of allergen cross-contact.
+Signed: Nimal Perera, Head of Quality, 09 Dec 2026
+
+Approved for release by Nimal Perera, Head of Quality.
+
+SYNTHETIC DATA FOR TRAINING ONLY. Fictional company, supplier and values.

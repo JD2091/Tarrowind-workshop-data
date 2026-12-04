@@ -1,0 +1,30 @@
+CERTIFICATE OF ANALYSIS
+Supplier: Kestrel Hill Farms (Pvt) Ltd (SUP-1003)
+Address: No. 7, Estate Road, Matale 21000, Sri Lanka
+CoA reference: KHF/CA/26/0402
+Date of issue: 05 Dec 2026
+Customer: Tarrowind Spice Works
+Product: Black pepper, whole (Piper nigrum L.)
+Customer lot number: BP-2612-0106
+Customer specification: TSW-SPEC-BP-001
+Quantity: 10,000 kg (400 x 25 kg PP bags)
+Origin: Matale, Sri Lanka
+Date of processing: 24 Nov 2026
+
+Results:
+- Moisture: 10.8 % w/w
+- Volatile oil: 2.4 mL/100 g
+- Extraneous matter: 0.6 % w/w
+- Total plate count: 3.9 x 10^5 cfu/g
+- E. coli: <3 cfu/g
+- Salmonella: Not detected in 25 g
+- Aflatoxin B1: 7.4 µg/kg
+- Total aflatoxins (B1+B2+G1+G2): 9.1 µg/kg
+
+Allergen cross-contact declaration:
+We declare that this lot was cleaned, graded and packed on dedicated spice lines. No ingredients containing the major food allergens (cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin, molluscs) are handled at this site, and there is no risk of allergen cross-contact.
+Signed: Nimal Perera, Head of Quality, 05 Dec 2026
+
+Approved for release by Nimal Perera, Head of Quality.
+
+SYNTHETIC DATA FOR TRAINING ONLY. Fictional company, supplier and values.
