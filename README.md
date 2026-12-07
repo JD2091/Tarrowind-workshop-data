@@ -31,8 +31,8 @@ Spec limits and results are illustrative, not regulatory references.
 ## Getting set up
 
 1. Unzip the pack somewhere you can find it.
-2. Upload `tarrowind_master_data.xlsx` to your OneDrive in a folder named `Tarrowind-<your tag>`, for example `Tarrowind-P03`. Keep the sheet and column names as they are.
-3. To send a test email: open the `.eml` file in Outlook, forward it to your own mailbox, and replace the **whole subject** with the subject in the file, putting your tag where it says `[TAG]`, for example `[P03] CoA BP-2612-0101 / SUP-1001`. Delete any `FW:` prefix; the Flow only starts for subjects that begin with your tag.
-4. If your organization blocks the Outlook connector, use the PDFs in `coa-pdf/` with the Manual Trigger fallback in Lab 3.
+2. Upload `tarrowind_master_data.xlsx` to your Google Drive in a folder named `Tarrowind-<your tag>`, for example `Tarrowind-P03`. Open it there and select **File → Save as Google Sheets**. Keep the sheet and column names as they are. To open the file on the VM itself, use LibreOffice Calc.
+3. To send a test email: in Gmail, write a new message to your own address, attach the matching PDF from `coa-pdf/`, and use the subject `[TAG] CoA <lot> / <supplier>` with your tag, for example `[P03] CoA BP-2612-0101 / SUP-1001`. The Flow only starts for subjects that begin with your tag.
+4. If your Gmail account won't connect, use the PDFs in `coa-pdf/` with the Manual Trigger fallback in Lab 3.
 
 To test the not-approved supplier path, change the supplier ID in a subject to `SUP-1004` (Suspended).
